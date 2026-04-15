@@ -1,0 +1,46 @@
+
+.App {
+  text-align: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f7f6;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.header {
+  background-color: #282c34;
+  padding: 40px;
+  color: white;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.profile-card {
+  background: white;
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.profile-img {
+  border-radius: 50%;
+  border: 5px solid #61dafb;
+  margin-bottom: 20px;
+}
+
+.skills-section ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.skills-section li {
+  background: #61dafb;
+  padding: 5px 15px;
+  border-radius: 20px;
+  font-weight: bold;
+}
